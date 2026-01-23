@@ -2964,18 +2964,107 @@ export default function SpotMeApp() {
         
         /* Responsive */
         @media (max-width: 768px) {
-          .admin-grid { grid-template-columns: 1fr; }
-          .admin-grid-equal { grid-template-columns: 1fr; }
+          .nav-bar {
+            padding: 12px 16px;
+            flex-wrap: wrap;
+            gap: 12px;
+          }
+          
+          .nav-brand { gap: 10px; }
+          .nav-logo { width: 36px; height: 36px; }
+          .nav-title { font-size: 16px; }
+          .nav-subtitle { font-size: 10px; }
+          
+          .nav-tabs {
+            order: 3;
+            width: 100%;
+            justify-content: center;
+            padding: 3px;
+            gap: 2px;
+          }
+          
+          .nav-tab {
+            padding: 8px 12px;
+            font-size: 12px;
+            flex: 1;
+            justify-content: center;
+          }
+          
+          .nav-notifications { padding: 6px; }
+          
+          .admin-view { padding: 16px; }
+          .admin-header h1 { font-size: 22px; }
+          .admin-header p { font-size: 13px; }
+          
+          .admin-grid { grid-template-columns: 1fr; gap: 16px; }
+          .admin-grid-equal { grid-template-columns: 1fr; gap: 16px; }
+          
           .trainer-cards { grid-template-columns: 1fr; }
-          .trainer-cards-row { grid-template-columns: repeat(2, 1fr); }
+          .trainer-cards-row { grid-template-columns: 1fr; gap: 12px; }
+          
+          .trainer-card { padding: 14px; }
+          .trainer-card-header { margin-bottom: 10px; }
+          .trainer-avatar { width: 36px; height: 36px; font-size: 14px; }
+          .trainer-card h3 { font-size: 14px; }
+          
+          .admin-section { padding: 16px; border-radius: 12px; }
+          .admin-section h2 { font-size: 14px; margin-bottom: 14px; }
+          .admin-section.full-width { margin-bottom: 16px; }
+          
+          .admin-section-scroll { 
+            padding: 16px; 
+            border-radius: 12px;
+            min-height: 200px;
+            max-height: 280px;
+          }
+          .admin-section-scroll h2 { font-size: 14px; margin-bottom: 14px; }
+          
+          .coverage-item { padding: 12px; flex-direction: column; align-items: flex-start; gap: 10px; }
+          .coverage-item-right { width: 100%; }
+          .coverage-needs-badge { width: 100%; text-align: center; }
+          
           .trainer-sections { grid-template-columns: 1fr; }
-          .nav-tabs { display: none; }
-          .trainer-header { flex-direction: column; text-align: center; }
+          .trainer-header { flex-direction: column; text-align: center; gap: 16px; padding: 16px; }
+          .trainer-info { flex-direction: column; }
+          .trainer-avatar.large { width: 48px; height: 48px; font-size: 18px; }
+          
           .btn-action { margin: 8px 0 0 0; width: 100%; justify-content: center; }
+          
+          .cancellations-section { padding: 16px; }
+          .trainer-cancellation-card { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; }
+          .cancellation-left { flex-wrap: wrap; }
+          .cancellation-right { width: 100%; }
+          
           .coverage-card { flex-direction: column; align-items: stretch; }
           .coverage-actions { margin-top: 12px; }
+          
           .checkbox-grid { grid-template-columns: repeat(2, 1fr); }
-          .admin-section-scroll { max-height: 300px; }
+          
+          .client-header { flex-direction: column; text-align: center; padding: 16px; }
+          .client-info { flex-direction: column; }
+          
+          .schedule-grid { gap: 4px; }
+          .schedule-day { font-size: 11px; padding: 6px 4px; }
+          .time-label { font-size: 10px; padding: 4px 2px; }
+          .schedule-cell { padding: 4px; min-height: 32px; font-size: 10px; }
+          
+          .modal { margin: 10px; max-height: 90vh; }
+          .modal-body { padding: 16px; }
+          .modal-actions { padding: 16px; }
+          
+          .calendar-grid-monthly { gap: 4px; }
+          .calendar-day-monthly { padding: 8px 4px; font-size: 12px; }
+        }
+        
+        @media (max-width: 480px) {
+          .nav-tabs { padding: 2px; }
+          .nav-tab { padding: 6px 8px; font-size: 11px; }
+          
+          .trainer-cards-row { grid-template-columns: 1fr; }
+          
+          .trainer-card-stats { gap: 12px; font-size: 12px; }
+          
+          .checkbox-grid { grid-template-columns: 1fr; }
         }
       `}</style>
       
